@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maya - Local-first knowledge workspace</title>
+    <meta
+      name="description"
+      content="Maya is a local-first knowledge workspace for Windows, macOS and Linux. Your notes are plain Markdown files in a folder you control - no lock-in, no cloud, no telemetry."
+    />
+    <meta name="theme-color" content="#111927" />
+    <meta property="og:title" content="Maya - Local-first knowledge workspace" />
+    <meta
+      property="og:description"
+      content="Your notes are plain Markdown files in a folder you control - no lock-in, no cloud, no telemetry."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/splash.png" />
+    <link rel="icon" type="image/png" href="assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="brand" href="#top">
+        <img src="assets/icon.png" alt="" width="28" height="28" />
+        <span>Maya</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="#security">Security</a>
+        <a href="https://github.com/RebornSEC/maya-releases/releases" class="nav-cta">Releases</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">
+            <span class="dot"></span>
+            Local-first knowledge workspace
+          </span>
+          <h1>
+            Your notes stay
+            <span class="accent">yours.</span>
+          </h1>
+          <p class="lede">
+            Maya is a desktop knowledge base built around a simple promise: every note is a
+            <code>.md</code> file on disk, every canvas is a <code>.canvas</code> file, and every
+            base view is a <code>.base</code> file. Open the vault folder in any editor and the
+            content is right there.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="https://github.com/RebornSEC/maya-releases/releases/latest"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1a1 1 0 0 1 1-1Z"
+                />
+              </svg>
+              Download for Windows
+            </a>
+            <a class="btn btn-ghost" href="#features">Explore features</a>
+          </div>
+          <ul class="hero-meta">
+            <li>Windows 10+</li>
+            <li>macOS 11+</li>
+            <li>Ubuntu 20.04+ / Debian 11+</li>
+            <li>No account required</li>
+          </ul>
+        </div>
+
+        <div class="hero-art">
+          <div class="art-frame">
+            <img
+              src="assets/splash.png"
+              alt="Maya workspace showing a Markdown note, file explorer and graph view"
+              width="1672"
+              height="941"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="pillars" aria-label="Why Maya">
+        <article class="pillar">
+          <h3>Local-first</h3>
+          <p>Works fully offline. Nothing leaves your machine unless you connect a Git remote.</p>
+        </article>
+        <article class="pillar">
+          <h3>Lightweight</h3>
+          <p>No background daemons, no polling loops, no telemetry. Just the app.</p>
+        </article>
+        <article class="pillar">
+          <h3>Secure by design</h3>
+          <p>Sandboxed renderer, strict CSP, encrypted tokens, checksum-verified updates.</p>
+        </article>
+        <article class="pillar">
+          <h3>No lock-in</h3>
+          <p>Standard Markdown files, portable between any editor, forever.</p>
+        </article>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span>Features</span>
+          <h2>Everything you need to think in plain text</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <h3>Writing and editing</h3>
+            <ul>
+              <li>Rich Markdown editor with live preview and reading view</li>
+              <li>Right-click formatting menu - links, bold, italic, highlights, code, math</li>
+              <li>Wiki-links, backlinks, tags and frontmatter</li>
+              <li>Templates and daily notes</li>
+              <li>Callouts, LaTeX math and Mermaid diagrams</li>
+              <li>Multi-language source viewer, read-only</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Organising</h3>
+            <ul>
+              <li>File explorer with drag-and-drop and context menus</li>
+              <li>Tabs with per-tab history and split panes</li>
+              <li>Graph view for connections across your vault</li>
+              <li>Canvas for free-form visual thinking</li>
+              <li>Base views - table, board and list</li>
+              <li>Full-text search, command palette and quick switcher</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Collaboration</h3>
+            <ul>
+              <li>Built-in Git source control for GitHub and GitLab</li>
+              <li>Encrypted tokens stored in the OS keychain</li>
+              <li>In-app notifications with unread badge</li>
+              <li>Automatic updates - silent download, one-click install</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Customisation</h3>
+            <ul>
+              <li>Full settings window with searchable options</li>
+              <li>20 core plugins and community plugin support</li>
+              <li>Themes and CSS snippets for full visual control</li>
+              <li>Hotkeys, keychain and interface density controls</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="download" class="section">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span>Download</span>
+          <h2>Get Maya</h2>
+          <p class="section-sub">
+            Every release includes <code>SHA256SUMS.txt</code> with the SHA-256 hash of each file.
+            Maya verifies every update before installing.
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <article class="card download-card">
+            <h3>Windows</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>File</th>
+                  <th>Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>Maya-Setup-&lt;version&gt;.exe</code></td>
+                  <td>Installer with Start Menu and desktop shortcuts</td>
+                </tr>
+                <tr>
+                  <td><code>Maya-&lt;version&gt;-portable.exe</code></td>
+                  <td>Single-file portable build - no installation required</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="note">
+              The installer is per-user (no administrator rights needed), supports a custom install
+              location, and preserves your vaults and settings on upgrade and uninstall.
+            </p>
+            <p class="note warn">
+              Builds are currently unsigned, so Windows SmartScreen may show
+              <em>"Windows protected your PC"</em> on first run. Choose <strong>More info &gt; Run anyway</strong>.
+            </p>
+          </article>
+
+          <article class="card download-card">
+            <h3>macOS and Linux</h3>
+            <p>
+              DMG for macOS, and AppImage and <code>.deb</code> packages for Linux, are published on
+              the releases page.
+            </p>
+            <div class="download-actions">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/RebornSEC/maya-releases/releases/latest"
+              >
+                Open releases
+              </a>
+              <a
+                class="btn btn-ghost"
+                href="https://github.com/RebornSEC/maya-releases/releases"
+              >
+                All versions
+              </a>
+            </div>
+            <h4>Verify a download</h4>
+            <pre><code>Get-FileHash .\Maya-Setup-&lt;version&gt;.exe -Algorithm SHA256</code></pre>
+            <pre><code>sha256sum Maya-Setup-&lt;version&gt;.exe</code></pre>
+          </article>
+        </div>
+      </section>
+
+      <section id="security" class="section">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span>Security</span>
+          <h2>Built to be trusted</h2>
+        </div>
+        <div class="security-grid">
+          <div class="security-item">
+            <h3>Sandboxed renderer</h3>
+            <p>Strict Content Security Policy and process isolation.</p>
+          </div>
+          <div class="security-item">
+            <h3>Validated IPC</h3>
+            <p>All communication between processes is validated and type-checked.</p>
+          </div>
+          <div class="security-item">
+            <h3>Encrypted tokens</h3>
+            <p>Git tokens are encrypted with the OS keychain and never exposed to the UI.</p>
+          </div>
+          <div class="security-item">
+            <h3>Verified updates</h3>
+            <p>Updates come only from allowlisted hosts and are checked against published checksums.</p>
+          </div>
+          <div class="security-item">
+            <h3>No telemetry</h3>
+            <p>No analytics, no tracking. The only network traffic is the update check and any Git remote you configure.</p>
+          </div>
+          <div class="security-item">
+            <h3>Hardened runtime</h3>
+            <p>Electron fuses disabled for Node injection, inspect flags and ASAR bypass.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section requirements">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span>System requirements</span>
+          <h2>Runs on modest hardware</h2>
+        </div>
+        <table class="req-table">
+          <thead>
+            <tr>
+              <th></th>
+              <th>Minimum</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>OS</strong></td>
+              <td>Windows 10+, macOS 11+, Ubuntu 20.04+ / Debian 11+</td>
+            </tr>
+            <tr>
+              <td><strong>RAM</strong></td>
+              <td>4 GB</td>
+            </tr>
+            <tr>
+              <td><strong>Disk</strong></td>
+              <td>200 MB for the app, plus your vault</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="cta">
+        <h2>Ready to take your notes back?</h2>
+        <p>Download Maya and open a folder. That is the whole setup.</p>
+        <a
+          class="btn btn-primary"
+          href="https://github.com/RebornSEC/maya-releases/releases/latest"
+        >
+          Download latest release
+        </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/icon.png" alt="" width="24" height="24" />
+          <span>Maya</span>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="https://github.com/RebornSEC/maya-releases/releases">Releases</a>
+          <a href="https://github.com/RebornSEC/maya-releases/issues">Issues</a>
+          <a href="https://github.com/RebornSEC/maya-releases">Repository</a>
+        </nav>
+        <p class="footer-copy">Maya is proprietary software. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const root = document.documentElement;
+      const prefersLight = window.matchMedia('(prefers-color-scheme: light)');
+      const apply = () => {
+        root.dataset.theme = prefersLight.matches ? 'light' : 'dark';
+      };
+      apply();
+      prefersLight.addEventListener('change', apply);
+    </script>
+  </body>
+</html>
