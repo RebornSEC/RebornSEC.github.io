@@ -71,7 +71,7 @@
                   d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1a1 1 0 0 1 1-1Z"
                 />
               </svg>
-              Download for Windows
+              Download for Windows &amp; Linux
             </a>
             <a class="btn btn-ghost" href="#features">Explore features</a>
           </div>
@@ -391,10 +391,33 @@
           </article>
 
           <article class="card download-card">
-            <h3>macOS and Linux</h3>
+            <h3>Linux</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>File</th>
+                  <th>Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>Maya-&lt;version&gt;-amd64.deb</code></td>
+                  <td>Debian/Ubuntu package - installs to <code>/opt/Maya</code>, adds a menu entry and a <code>maya</code> command</td>
+                </tr>
+              </tbody>
+            </table>
+            <pre><code>sudo apt install ./Maya-&lt;version&gt;-amd64.deb</code></pre>
+            <p class="note">
+              Requires Ubuntu 20.04 / Debian 11 or newer (64-bit). The package pulls in the Electron
+              runtime libraries it needs, and removes cleanly with
+              <code>sudo apt remove maya-knowledge</code>.
+            </p>
+          </article>
+
+          <article class="card download-card">
+            <h3>macOS</h3>
             <p>
-              DMG for macOS, and AppImage and <code>.deb</code> packages for Linux, are published on
-              the releases page.
+              The DMG is published on the releases page.
             </p>
             <div class="download-actions">
               <a
@@ -410,9 +433,16 @@
                 All versions
               </a>
             </div>
-            <h4>Verify a download</h4>
+          </article>
+
+          <article class="card download-card">
+            <h3>Verify a download</h3>
+            <p class="note">
+              Compare the hash of the file you downloaded with the matching line in
+              <code>SHA256SUMS.txt</code>.
+            </p>
             <pre><code>Get-FileHash .\Maya-Setup-&lt;version&gt;.exe -Algorithm SHA256</code></pre>
-            <pre><code>sha256sum Maya-Setup-&lt;version&gt;.exe</code></pre>
+            <pre><code>sha256sum Maya-&lt;version&gt;-amd64.deb</code></pre>
           </article>
         </div>
       </section>
