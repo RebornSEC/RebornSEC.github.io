@@ -35,6 +35,7 @@
         <span>Maya</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
+        <a href="#screens">Screenshots</a>
         <a href="#features">Features</a>
         <a href="#download">Download</a>
         <a href="#security">Security</a>
@@ -111,6 +112,191 @@
           <h3>No lock-in</h3>
           <p>Standard Markdown files, portable between any editor, forever.</p>
         </article>
+      </section>
+
+      <section id="screens" class="section">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span>Screenshots</span>
+          <h2>A look inside the workspace</h2>
+          <p class="section-sub">
+            Every screenshot below is the real app, taken from the bundled demo vault - no mockups,
+            no retouching.
+          </p>
+        </div>
+
+        <div class="showcase" data-showcase>
+          <div class="showcase-stage">
+            <div class="art-frame showcase-frame">
+              <img
+                class="showcase-image"
+                src="assets/screens/editor.png"
+                alt="Maya editor showing a Markdown note with the file explorer and properties panel"
+                width="1600"
+                height="1000"
+                data-showcase-image
+              />
+            </div>
+            <div class="showcase-caption">
+              <div>
+                <h3 data-showcase-title>Editor</h3>
+                <p data-showcase-desc>
+                  Live preview, frontmatter properties, backlinks and the file explorer in one
+                  window.
+                </p>
+              </div>
+              <span class="showcase-count" data-showcase-count>1 / 5</span>
+            </div>
+          </div>
+
+          <div class="showcase-thumbs" role="tablist" aria-label="Screenshot views">
+            <button
+              type="button"
+              class="thumb is-active"
+              role="tab"
+              aria-selected="true"
+              data-src="assets/screens/editor.png"
+              data-title="Editor"
+              data-desc="Live preview, frontmatter properties, backlinks and the file explorer in one window."
+              data-alt="Maya editor showing a Markdown note with the file explorer and properties panel"
+            >
+              <img src="assets/screens/editor.png" alt="" loading="lazy" />
+              <span>Editor</span>
+            </button>
+            <button
+              type="button"
+              class="thumb"
+              role="tab"
+              aria-selected="false"
+              data-src="assets/screens/reading.png"
+              data-title="Reading view"
+              data-desc="Rendered Markdown with callouts, tables, embeds and syntax-highlighted code."
+              data-alt="Maya reading view rendering a note with callouts and a table"
+            >
+              <img src="assets/screens/reading.png" alt="" loading="lazy" />
+              <span>Reading</span>
+            </button>
+            <button
+              type="button"
+              class="thumb"
+              role="tab"
+              aria-selected="false"
+              data-src="assets/screens/graph.png"
+              data-title="Graph view"
+              data-desc="Every note and link in your vault, laid out with a force-directed graph."
+              data-alt="Maya graph view showing connected notes as a force-directed network"
+            >
+              <img src="assets/screens/graph.png" alt="" loading="lazy" />
+              <span>Graph</span>
+            </button>
+            <button
+              type="button"
+              class="thumb"
+              role="tab"
+              aria-selected="false"
+              data-src="assets/screens/canvas.png"
+              data-title="Canvas"
+              data-desc="Free-form boards with grouped notes, file cards, links and labelled edges."
+              data-alt="Maya canvas board with grouped cards connected by labelled arrows"
+            >
+              <img src="assets/screens/canvas.png" alt="" loading="lazy" />
+              <span>Canvas</span>
+            </button>
+            <button
+              type="button"
+              class="thumb"
+              role="tab"
+              aria-selected="false"
+              data-src="assets/screens/base.png"
+              data-title="Bases"
+              data-desc="Live tables built from your notes, filtered by tag or folder and driven by properties."
+              data-alt="Maya base view showing a table of notes with status, priority and owner columns"
+            >
+              <img src="assets/screens/base.png" alt="" loading="lazy" />
+              <span>Bases</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="shot-grid">
+          <figure class="shot">
+            <img
+              src="assets/screens/math.png"
+              alt="Maya note with LaTeX math rendered by KaTeX"
+              width="1600"
+              height="1000"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Math</strong>
+              <span>LaTeX rendered inline and in display blocks.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <img
+              src="assets/screens/diagrams.png"
+              alt="Maya note with Mermaid flowcharts, sequence and class diagrams"
+              width="1600"
+              height="1000"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Diagrams</strong>
+              <span>Mermaid flowcharts, sequences and class diagrams.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <img
+              src="assets/screens/markdown.png"
+              alt="Maya note showing callouts, task lists, tables and code blocks"
+              width="1600"
+              height="1000"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Markdown</strong>
+              <span>Callouts, tasks, tables, embeds and wiki-links.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <img
+              src="assets/screens/code.png"
+              alt="Maya note with syntax-highlighted code samples"
+              width="1600"
+              height="1000"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Code</strong>
+              <span>Syntax highlighting for dozens of languages.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <img
+              src="assets/screens/command-palette.png"
+              alt="Maya command palette listing available commands"
+              width="1600"
+              height="1000"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Command palette</strong>
+              <span>Every action a keystroke away.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <img
+              src="assets/screens/settings.png"
+              alt="Maya settings window with searchable options"
+              width="1600"
+              height="1000"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Settings</strong>
+              <span>Searchable options for editor, theme and plugins.</span>
+            </figcaption>
+          </figure>
+        </div>
       </section>
 
       <section id="features" class="section">
@@ -328,6 +514,42 @@
       };
       apply();
       prefersLight.addEventListener('change', apply);
+
+      // Screenshot showcase: click a thumbnail to swap the stage image.
+      const showcase = document.querySelector('[data-showcase]');
+      if (showcase) {
+        const image = showcase.querySelector('[data-showcase-image]');
+        const title = showcase.querySelector('[data-showcase-title]');
+        const desc = showcase.querySelector('[data-showcase-desc]');
+        const count = showcase.querySelector('[data-showcase-count]');
+        const thumbs = Array.from(showcase.querySelectorAll('.thumb'));
+
+        const select = (index) => {
+          const thumb = thumbs[index];
+          if (!thumb) return;
+          thumbs.forEach((t, i) => {
+            const active = i === index;
+            t.classList.toggle('is-active', active);
+            t.setAttribute('aria-selected', String(active));
+          });
+          image.src = thumb.dataset.src;
+          image.alt = thumb.dataset.alt || '';
+          title.textContent = thumb.dataset.title || '';
+          desc.textContent = thumb.dataset.desc || '';
+          count.textContent = `${index + 1} / ${thumbs.length}`;
+        };
+
+        thumbs.forEach((thumb, index) => {
+          thumb.addEventListener('click', () => select(index));
+          thumb.addEventListener('keydown', (event) => {
+            if (event.key !== 'ArrowDown' && event.key !== 'ArrowRight') return;
+            event.preventDefault();
+            const next = (index + 1) % thumbs.length;
+            thumbs[next].focus();
+            select(next);
+          });
+        });
+      }
     </script>
   </body>
 </html>
